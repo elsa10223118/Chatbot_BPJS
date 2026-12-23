@@ -1,0 +1,221 @@
+text,intent,answer,group_id
+Melaporkan faskes tidak melayani peserta itu bagaimana ya?,pengaduan,"Pengaduan layanan dapat disampaikan melalui Care Center 165, PANDAWA, Mobile JKN, atau kantor BPJS Kesehatan.",pengaduan_15
+"Selamat siang , selamat beraktivitas.",sapaan,"Halo, selamat datang di layanan informasi BPJS Kesehatan. Silakan sampaikan pertanyaan Anda.",sapaan_3
+"Oke sudah cukup , infonya membantu.",penutup,Terima kasih sudah menggunakan layanan informasi BPJS Kesehatan.,penutup_11
+"Mau tanya, melaporkan obat tidak diberikan bisa lewat mana?",pengaduan,"Pengaduan layanan dapat disampaikan melalui Care Center 165, PANDAWA, Mobile JKN, atau kantor BPJS Kesehatan.",pengaduan_21
+"Info dong, mengurus kepesertaan mandiri setelah berhenti bekerja gimana?",peserta_mandiri,Peserta mandiri atau PBPU mendaftarkan diri dan keluarganya serta membayar iuran secara mandiri.,peserta_mandiri_7
+"Info dong, mengetahui syarat pindah faskes antar kota gimana?",ganti_faskes,Perubahan faskes tingkat pertama dapat dilakukan melalui Mobile JKN atau kanal resmi BPJS Kesehatan sesuai ketentuan.,ganti_faskes_20
+"Saya perlu mendaftarkan anak ke dalam kepesertaan keluarga, harus bagaimana?",daftar_peserta,Pendaftaran peserta dapat dilakukan melalui kanal resmi BPJS Kesehatan dengan menyiapkan identitas dan data keluarga.,daftar_peserta_4
+"Info dong, mengurus pindah faskes lewat PANDAWA gimana?",ganti_faskes,Perubahan faskes tingkat pertama dapat dilakukan melalui Mobile JKN atau kanal resmi BPJS Kesehatan sesuai ketentuan.,ganti_faskes_17
+Menghapus peserta yang sudah meninggal itu bagaimana ya?,ubah_data,"Perubahan data peserta dapat dilakukan melalui Mobile JKN, PANDAWA, atau kantor BPJS Kesehatan dengan dokumen pendukung.",ubah_data_15
+"Permisi, jadwal bioskop hari ini?",out_of_scope,"Maaf, pertanyaan tersebut berada di luar cakupan informasi layanan BPJS Kesehatan.",out_of_scope_11
+Tolong jelaskan cara mengaktifkan kembali PBPU nonaktif.,peserta_mandiri,Peserta mandiri atau PBPU mendaftarkan diri dan keluarganya serta membayar iuran secara mandiri.,peserta_mandiri_20
+Bagaimana cara mengurus serangan jantung ke IGD?,gawat_darurat,"Dalam kondisi gawat darurat, peserta dapat langsung menuju IGD rumah sakit terdekat.",gawat_darurat_17
+"Kalau menghitung denda telat bayar iuran, caranya seperti apa?",tunggakan_denda,Tunggakan iuran perlu dilunasi agar kepesertaan dapat digunakan kembali sesuai ketentuan.,tunggakan_denda_15
+Mengetahui tindak lanjut laporan pengaduan itu bagaimana ya?,pengaduan,"Pengaduan layanan dapat disampaikan melalui Care Center 165, PANDAWA, Mobile JKN, atau kantor BPJS Kesehatan.",pengaduan_24
+"Saya mau mengecek jadwal dokter untuk antrean, prosedurnya bagaimana?",antrean_online,Antrean online dapat diambil melalui Mobile JKN atau kanal pendaftaran fasilitas kesehatan sesuai ketersediaan.,antrean_online_2
+"Saya perlu mengajukan cicilan REHAB, harus bagaimana?",tunggakan_denda,Tunggakan iuran perlu dilunasi agar kepesertaan dapat digunakan kembali sesuai ketentuan.,tunggakan_denda_13
+Tolong arahannya untuk mengetahui fitur yang ada di Mobile JKN.,mobile_jkn,Mobile JKN adalah aplikasi resmi BPJS Kesehatan untuk mengakses layanan kepesertaan secara digital.,mobile_jkn_3
+Tolong jelaskan cara mengetahui alur berobat di klinik.,prosedur_berobat,"Berobat dimulai dari faskes tingkat pertama sesuai kepesertaan, kecuali kondisi gawat darurat.",prosedur_berobat_4
+Bagaimana cara mengecek kelas dan faskes terdaftar?,cek_status,"Status kepesertaan dapat dicek melalui Mobile JKN, PANDAWA, Care Center, atau kantor BPJS Kesehatan.",cek_status_8
+Oke sudah cukup ya.,penutup,Terima kasih sudah menggunakan layanan informasi BPJS Kesehatan.,penutup_11
+"Saya ingin melunasi tunggakan lewat minimarket, syaratnya apa saja?",tunggakan_denda,Tunggakan iuran perlu dilunasi agar kepesertaan dapat digunakan kembali sesuai ketentuan.,tunggakan_denda_21
+"Kalau ingin mengetahui rumah sakit tujuan rujukan, langkahnya apa saja?",rujukan,Rujukan diberikan oleh faskes tingkat pertama bila peserta membutuhkan layanan lanjutan di rumah sakit.,rujukan_6
+Tolong arahannya untuk mengetahui lama rawat inap yang dibayar.,rawat_inap,Rawat inap dilakukan berdasarkan indikasi medis dan hak kelas peserta di fasilitas kesehatan yang bekerja sama.,rawat_inap_16
+Saya belum paham soal mengetahui rujukan berlaku berapa lama.,rujukan,Rujukan diberikan oleh faskes tingkat pertama bila peserta membutuhkan layanan lanjutan di rumah sakit.,rujukan_11
+"Kalau ingin melaporkan obat tidak diberikan, langkahnya apa saja?",pengaduan,"Pengaduan layanan dapat disampaikan melalui Care Center 165, PANDAWA, Mobile JKN, atau kantor BPJS Kesehatan.",pengaduan_21
+Mengetahui layanan fisioterapi yang ditanggung bisa dilakukan di mana?,layanan_ditanggung,Layanan yang ditanggung mengikuti ketentuan manfaat BPJS Kesehatan dan indikasi medis.,layanan_ditanggung_7
+"Kalau ingin mengubah alamat domisili peserta, langkahnya apa saja?",ubah_data,"Perubahan data peserta dapat dilakukan melalui Mobile JKN, PANDAWA, atau kantor BPJS Kesehatan dengan dokumen pendukung.",ubah_data_11
+"Terima kasih sudah membantu , infonya membantu.",penutup,Terima kasih sudah menggunakan layanan informasi BPJS Kesehatan.,penutup_17
+"Oke terima kasih , sudah paham.",penutup,Terima kasih sudah menggunakan layanan informasi BPJS Kesehatan.,penutup_1
+Mengetahui iuran peserta pbi ditanggung siapa itu bagaimana ya?,peserta_pbi,Peserta PBI adalah peserta penerima bantuan iuran dari pemerintah sesuai data dan ketentuan yang berlaku.,peserta_pbi_7
+Mengurus pindah faskes lewat pandawa itu bagaimana ya?,ganti_faskes,Perubahan faskes tingkat pertama dapat dilakukan melalui Mobile JKN atau kanal resmi BPJS Kesehatan sesuai ketentuan.,ganti_faskes_17
+"Kalau ingin membayar iuran dengan transfer bank, langkahnya apa saja?",bayar_iuran,Iuran dapat dibayar melalui kanal pembayaran resmi yang bekerja sama dengan BPJS Kesehatan.,bayar_iuran_15
+Bisa dibantu info mengetahui rujukan untuk fisioterapi?,rujukan,Rujukan diberikan oleh faskes tingkat pertama bila peserta membutuhkan layanan lanjutan di rumah sakit.,rujukan_22
+"Info dong, mengetahui layanan fisioterapi yang ditanggung gimana?",layanan_ditanggung,Layanan yang ditanggung mengikuti ketentuan manfaat BPJS Kesehatan dan indikasi medis.,layanan_ditanggung_7
+Saya belum paham soal mengetahui nominal iuran kelas dua.,iuran,Besaran iuran mengikuti kelas rawat dan segmen kepesertaan sesuai ketentuan yang berlaku.,iuran_1
+Saya belum paham soal mengakses kartu digital setelah lupa kata sandi.,kartu_digital,Kartu peserta digital dapat diakses melalui aplikasi Mobile JKN.,kartu_digital_19
+"Mau tanya, naik kelas dari kelas tiga ke kelas dua bisa lewat mana?",kelas_rawat,Kelas rawat mengikuti hak kelas peserta dan ketentuan Kelas Rawat Inap Standar yang berlaku.,kelas_rawat_12
+Mengurus kepesertaan mandiri setelah berhenti bekerja bisa dilakukan di mana?,peserta_mandiri,Peserta mandiri atau PBPU mendaftarkan diri dan keluarganya serta membayar iuran secara mandiri.,peserta_mandiri_7
+Bisa dibantu info mengubah nomor ponsel di Mobile JKN?,mobile_jkn,Mobile JKN adalah aplikasi resmi BPJS Kesehatan untuk mengakses layanan kepesertaan secara digital.,mobile_jkn_4
+Bagaimana cara mengubah jadwal antrean berobat?,antrean_online,Antrean online dapat diambil melalui Mobile JKN atau kanal pendaftaran fasilitas kesehatan sesuai ketersediaan.,antrean_online_4
+"Saya ingin mengetahui prosedur rawat inap darurat, syaratnya apa saja?",rawat_inap,Rawat inap dilakukan berdasarkan indikasi medis dan hak kelas peserta di fasilitas kesehatan yang bekerja sama.,rawat_inap_9
+Tolong arahannya untuk mendaftarkan anggota keluarga yang baru menikah.,daftar_peserta,Pendaftaran peserta dapat dilakukan melalui kanal resmi BPJS Kesehatan dengan menyiapkan identitas dan data keluarga.,daftar_peserta_19
+Mengubah kelas rawat menjadi kelas satu itu bagaimana ya?,kelas_rawat,Kelas rawat mengikuti hak kelas peserta dan ketentuan Kelas Rawat Inap Standar yang berlaku.,kelas_rawat_14
+Tolong arahannya untuk menampilkan kartu digital orang tua.,kartu_digital,Kartu peserta digital dapat diakses melalui aplikasi Mobile JKN.,kartu_digital_20
+Tolong jelaskan cara memastikan iuran sudah membuat kartu aktif.,cek_status,"Status kepesertaan dapat dicek melalui Mobile JKN, PANDAWA, Care Center, atau kantor BPJS Kesehatan.",cek_status_16
+"Info dong, mengubah kelas rawat menjadi kelas satu gimana?",kelas_rawat,Kelas rawat mengikuti hak kelas peserta dan ketentuan Kelas Rawat Inap Standar yang berlaku.,kelas_rawat_14
+Tolong jelaskan cara mengubah nama ibu kandung peserta.,ubah_data,"Perubahan data peserta dapat dilakukan melalui Mobile JKN, PANDAWA, atau kantor BPJS Kesehatan dengan dokumen pendukung.",ubah_data_20
+"Info dong, mengubah data peserta yang salah input gimana?",ubah_data,"Perubahan data peserta dapat dilakukan melalui Mobile JKN, PANDAWA, atau kantor BPJS Kesehatan dengan dokumen pendukung.",ubah_data_24
+"Saya mau mengakses kartu digital setelah ganti ponsel, prosedurnya bagaimana?",kartu_digital,Kartu peserta digital dapat diakses melalui aplikasi Mobile JKN.,kartu_digital_9
+"Mau tanya, mengetahui kartu digital berlaku di semua faskes bisa lewat mana?",kartu_digital,Kartu peserta digital dapat diakses melalui aplikasi Mobile JKN.,kartu_digital_17
+Bisa dibantu info mengubah kelas peserta mandiri?,peserta_mandiri,Peserta mandiri atau PBPU mendaftarkan diri dan keluarganya serta membayar iuran secara mandiri.,peserta_mandiri_11
+"Saya perlu mengetahui rujukan berlaku berapa lama, harus bagaimana?",rujukan,Rujukan diberikan oleh faskes tingkat pertama bila peserta membutuhkan layanan lanjutan di rumah sakit.,rujukan_11
+Tolong jelaskan cara mengetahui iuran peserta pekerja.,iuran,Besaran iuran mengikuti kelas rawat dan segmen kepesertaan sesuai ketentuan yang berlaku.,iuran_12
+Bagaimana cara mengetahui tambal gigi ditanggung atau tidak?,layanan_ditanggung,Layanan yang ditanggung mengikuti ketentuan manfaat BPJS Kesehatan dan indikasi medis.,layanan_ditanggung_0
+"Kalau mengajukan bantuan iuran dari pemerintah, caranya seperti apa?",peserta_pbi,Peserta PBI adalah peserta penerima bantuan iuran dari pemerintah sesuai data dan ketentuan yang berlaku.,peserta_pbi_8
+"Info dong, mengetahui alur berobat peserta baru gimana?",prosedur_berobat,"Berobat dimulai dari faskes tingkat pertama sesuai kepesertaan, kecuali kondisi gawat darurat.",prosedur_berobat_23
+"Saya ingin mengetahui kartu digital berlaku di semua faskes, syaratnya apa saja?",kartu_digital,Kartu peserta digital dapat diakses melalui aplikasi Mobile JKN.,kartu_digital_17
+Bisa dibantu info mengetahui tambal gigi ditanggung atau tidak?,layanan_ditanggung,Layanan yang ditanggung mengikuti ketentuan manfaat BPJS Kesehatan dan indikasi medis.,layanan_ditanggung_0
+"Mau tanya, mengetahui kamar rawat inap yang tersedia bisa lewat mana?",rawat_inap,Rawat inap dilakukan berdasarkan indikasi medis dan hak kelas peserta di fasilitas kesehatan yang bekerja sama.,rawat_inap_2
+Bagaimana cara mengetahui iuran peserta PBI dan mandiri?,iuran,Besaran iuran mengikuti kelas rawat dan segmen kepesertaan sesuai ketentuan yang berlaku.,iuran_19
+Saya belum paham soal mengaktifkan kembali PBI yang nonaktif.,peserta_pbi,Peserta PBI adalah peserta penerima bantuan iuran dari pemerintah sesuai data dan ketentuan yang berlaku.,peserta_pbi_4
+"Info dong, melaporkan faskes tidak melayani peserta gimana?",pengaduan,"Pengaduan layanan dapat disampaikan melalui Care Center 165, PANDAWA, Mobile JKN, atau kantor BPJS Kesehatan.",pengaduan_15
+Bisa dibantu info mengajukan bantuan iuran dari pemerintah?,peserta_pbi,Peserta PBI adalah peserta penerima bantuan iuran dari pemerintah sesuai data dan ketentuan yang berlaku.,peserta_pbi_8
+"Mau tanya, mengetahui prosedur rawat inap darurat bisa lewat mana?",rawat_inap,Rawat inap dilakukan berdasarkan indikasi medis dan hak kelas peserta di fasilitas kesehatan yang bekerja sama.,rawat_inap_9
+"Assalamualaikum , admin.",sapaan,"Halo, selamat datang di layanan informasi BPJS Kesehatan. Silakan sampaikan pertanyaan Anda.",sapaan_5
+Bisa dibantu info mengetahui syarat cicilan tunggakan?,tunggakan_denda,Tunggakan iuran perlu dilunasi agar kepesertaan dapat digunakan kembali sesuai ketentuan.,tunggakan_denda_9
+"Mau tanya, membayar iuran untuk bulan depan bisa lewat mana?",bayar_iuran,Iuran dapat dibayar melalui kanal pembayaran resmi yang bekerja sama dengan BPJS Kesehatan.,bayar_iuran_9
+Mengurus administrasi setelah masuk igd itu bagaimana ya?,gawat_darurat,"Dalam kondisi gawat darurat, peserta dapat langsung menuju IGD rumah sakit terdekat.",gawat_darurat_3
+"Saya perlu mendaftarkan orang tua yang belum terdaftar, harus bagaimana?",daftar_peserta,Pendaftaran peserta dapat dilakukan melalui kanal resmi BPJS Kesehatan dengan menyiapkan identitas dan data keluarga.,daftar_peserta_17
+"Saya ingin pindah faskes ke puskesmas dekat rumah, syaratnya apa saja?",ganti_faskes,Perubahan faskes tingkat pertama dapat dilakukan melalui Mobile JKN atau kanal resmi BPJS Kesehatan sesuai ketentuan.,ganti_faskes_0
+"Saya mau mengetahui segmen kepesertaan saya, prosedurnya bagaimana?",cek_status,"Status kepesertaan dapat dicek melalui Mobile JKN, PANDAWA, Care Center, atau kantor BPJS Kesehatan.",cek_status_7
+"Mau tanya, mengetahui rumah sakit tujuan rujukan bisa lewat mana?",rujukan,Rujukan diberikan oleh faskes tingkat pertama bila peserta membutuhkan layanan lanjutan di rumah sakit.,rujukan_6
+"Mau tanya, mengetahui faskes yang tercatat di kepesertaan bisa lewat mana?",cek_status,"Status kepesertaan dapat dicek melalui Mobile JKN, PANDAWA, Care Center, atau kantor BPJS Kesehatan.",cek_status_18
+Tolong jelaskan cara berobat ketika faskes pertama tutup.,prosedur_berobat,"Berobat dimulai dari faskes tingkat pertama sesuai kepesertaan, kecuali kondisi gawat darurat.",prosedur_berobat_18
+"Tolong info, cara membuat kue bolu?",out_of_scope,"Maaf, pertanyaan tersebut berada di luar cakupan informasi layanan BPJS Kesehatan.",out_of_scope_6
+"Untuk mendaftarkan anggota keluarga yang baru menikah, saya harus mulai dari mana?",daftar_peserta,Pendaftaran peserta dapat dilakukan melalui kanal resmi BPJS Kesehatan dengan menyiapkan identitas dan data keluarga.,daftar_peserta_19
+"Saya mau mendaftarkan anak ke dalam kepesertaan keluarga, prosedurnya bagaimana?",daftar_peserta,Pendaftaran peserta dapat dilakukan melalui kanal resmi BPJS Kesehatan dengan menyiapkan identitas dan data keluarga.,daftar_peserta_4
+"Saya perlu mendaftarkan orang tua sebagai peserta, harus bagaimana?",daftar_peserta,Pendaftaran peserta dapat dilakukan melalui kanal resmi BPJS Kesehatan dengan menyiapkan identitas dan data keluarga.,daftar_peserta_2
+"Kalau mengubah jadwal antrean berobat, caranya seperti apa?",antrean_online,Antrean online dapat diambil melalui Mobile JKN atau kanal pendaftaran fasilitas kesehatan sesuai ketersediaan.,antrean_online_4
+"Kalau ingin mengetahui biaya IGD memakai BPJS, langkahnya apa saja?",gawat_darurat,"Dalam kondisi gawat darurat, peserta dapat langsung menuju IGD rumah sakit terdekat.",gawat_darurat_19
+Membatalkan antrean online itu bagaimana ya?,antrean_online,Antrean online dapat diambil melalui Mobile JKN atau kanal pendaftaran fasilitas kesehatan sesuai ketersediaan.,antrean_online_3
+"Untuk mengetahui lama rawat inap yang dibayar, saya harus mulai dari mana?",rawat_inap,Rawat inap dilakukan berdasarkan indikasi medis dan hak kelas peserta di fasilitas kesehatan yang bekerja sama.,rawat_inap_16
+"Info dong, mengetahui faskes yang masih tersedia gimana?",ganti_faskes,Perubahan faskes tingkat pertama dapat dilakukan melalui Mobile JKN atau kanal resmi BPJS Kesehatan sesuai ketentuan.,ganti_faskes_13
+"Selamat siang , mau bertanya.",sapaan,"Halo, selamat datang di layanan informasi BPJS Kesehatan. Silakan sampaikan pertanyaan Anda.",sapaan_3
+Bisa dibantu info menghitung denda telat bayar iuran?,tunggakan_denda,Tunggakan iuran perlu dilunasi agar kepesertaan dapat digunakan kembali sesuai ketentuan.,tunggakan_denda_15
+"Info dong, mengetahui perubahan nominal iuran terbaru gimana?",iuran,Besaran iuran mengikuti kelas rawat dan segmen kepesertaan sesuai ketentuan yang berlaku.,iuran_15
+Menggunakan mobile jkn di ponsel baru itu bagaimana ya?,mobile_jkn,Mobile JKN adalah aplikasi resmi BPJS Kesehatan untuk mengakses layanan kepesertaan secara digital.,mobile_jkn_17
+"Untuk mengetahui jumlah tempat tidur KRIS, saya harus mulai dari mana?",kelas_rawat,Kelas rawat mengikuti hak kelas peserta dan ketentuan Kelas Rawat Inap Standar yang berlaku.,kelas_rawat_16
+"Tolong info, obat batuk yang ampuh apa?",out_of_scope,"Maaf, pertanyaan tersebut berada di luar cakupan informasi layanan BPJS Kesehatan.",out_of_scope_24
+"Kalau mengurus serangan jantung ke IGD, caranya seperti apa?",gawat_darurat,"Dalam kondisi gawat darurat, peserta dapat langsung menuju IGD rumah sakit terdekat.",gawat_darurat_17
+Mengatasi mobile jkn selalu memuat bisa dilakukan di mana?,mobile_jkn,Mobile JKN adalah aplikasi resmi BPJS Kesehatan untuk mengakses layanan kepesertaan secara digital.,mobile_jkn_19
+"Hai, bisa dibantu , mau bertanya.",sapaan,"Halo, selamat datang di layanan informasi BPJS Kesehatan. Silakan sampaikan pertanyaan Anda.",sapaan_9
+"Untuk mengetahui alur berobat di klinik, saya harus mulai dari mana?",prosedur_berobat,"Berobat dimulai dari faskes tingkat pertama sesuai kepesertaan, kecuali kondisi gawat darurat.",prosedur_berobat_4
+"Saya ingin mengetahui operasi usus buntu ditanggung, syaratnya apa saja?",layanan_ditanggung,Layanan yang ditanggung mengikuti ketentuan manfaat BPJS Kesehatan dan indikasi medis.,layanan_ditanggung_10
+"Info dong, mengurus administrasi setelah masuk IGD gimana?",gawat_darurat,"Dalam kondisi gawat darurat, peserta dapat langsung menuju IGD rumah sakit terdekat.",gawat_darurat_3
+Membatalkan antrean online bisa dilakukan di mana?,antrean_online,Antrean online dapat diambil melalui Mobile JKN atau kanal pendaftaran fasilitas kesehatan sesuai ketersediaan.,antrean_online_3
+Mengetahui perbedaan pbi apbn dan apbd itu bagaimana ya?,peserta_pbi,Peserta PBI adalah peserta penerima bantuan iuran dari pemerintah sesuai data dan ketentuan yang berlaku.,peserta_pbi_21
+Bisa dibantu info mengatasi akun terdaftar di nomor lama?,mobile_jkn,Mobile JKN adalah aplikasi resmi BPJS Kesehatan untuk mengakses layanan kepesertaan secara digital.,mobile_jkn_22
+"Mau tanya, mengetahui biaya IGD memakai BPJS bisa lewat mana?",gawat_darurat,"Dalam kondisi gawat darurat, peserta dapat langsung menuju IGD rumah sakit terdekat.",gawat_darurat_19
+"Saya mau tahu, jadwal bioskop hari ini?",out_of_scope,"Maaf, pertanyaan tersebut berada di luar cakupan informasi layanan BPJS Kesehatan.",out_of_scope_11
+Makasih banyak kak.,penutup,Terima kasih sudah menggunakan layanan informasi BPJS Kesehatan.,penutup_2
+Mengajukan pbi melalui desa bisa dilakukan di mana?,peserta_pbi,Peserta PBI adalah peserta penerima bantuan iuran dari pemerintah sesuai data dan ketentuan yang berlaku.,peserta_pbi_13
+Tolong jelaskan cara menampilkan kartu digital orang tua.,kartu_digital,Kartu peserta digital dapat diakses melalui aplikasi Mobile JKN.,kartu_digital_20
+"Kak, obat batuk yang ampuh apa?",out_of_scope,"Maaf, pertanyaan tersebut berada di luar cakupan informasi layanan BPJS Kesehatan.",out_of_scope_24
+"Saya ingin membayar iuran setelah ganti kelas, syaratnya apa saja?",bayar_iuran,Iuran dapat dibayar melalui kanal pembayaran resmi yang bekerja sama dengan BPJS Kesehatan.,bayar_iuran_19
+Bagaimana cara melihat kartu peserta digital di aplikasi?,kartu_digital,Kartu peserta digital dapat diakses melalui aplikasi Mobile JKN.,kartu_digital_0
+"Saya perlu mengecek jadwal dokter untuk antrean, harus bagaimana?",antrean_online,Antrean online dapat diambil melalui Mobile JKN atau kanal pendaftaran fasilitas kesehatan sesuai ketersediaan.,antrean_online_2
+"Saya mau beralih menjadi peserta mandiri, prosedurnya bagaimana?",peserta_mandiri,Peserta mandiri atau PBPU mendaftarkan diri dan keluarganya serta membayar iuran secara mandiri.,peserta_mandiri_1
+Bisa dibantu info mengatasi antrean online tidak tersedia?,antrean_online,Antrean online dapat diambil melalui Mobile JKN atau kanal pendaftaran fasilitas kesehatan sesuai ketersediaan.,antrean_online_17
+Bagaimana cara mengatasi antrean online tidak tersedia?,antrean_online,Antrean online dapat diambil melalui Mobile JKN atau kanal pendaftaran fasilitas kesehatan sesuai ketersediaan.,antrean_online_17
+"Saya mau mendaftarkan orang tua sebagai peserta, prosedurnya bagaimana?",daftar_peserta,Pendaftaran peserta dapat dilakukan melalui kanal resmi BPJS Kesehatan dengan menyiapkan identitas dan data keluarga.,daftar_peserta_2
+"Untuk berobat ke spesialis dengan rujukan, saya harus mulai dari mana?",rujukan,Rujukan diberikan oleh faskes tingkat pertama bila peserta membutuhkan layanan lanjutan di rumah sakit.,rujukan_3
+"Untuk mengecek kartu saya masih aktif atau tidak, saya harus mulai dari mana?",cek_status,"Status kepesertaan dapat dicek melalui Mobile JKN, PANDAWA, Care Center, atau kantor BPJS Kesehatan.",cek_status_0
+"Hai, bisa dibantu , admin.",sapaan,"Halo, selamat datang di layanan informasi BPJS Kesehatan. Silakan sampaikan pertanyaan Anda.",sapaan_9
+Saya belum paham soal mendapatkan kamar sesuai hak kelas.,rawat_inap,Rawat inap dilakukan berdasarkan indikasi medis dan hak kelas peserta di fasilitas kesehatan yang bekerja sama.,rawat_inap_7
+"Hai admin bpjs , saya mau konsultasi.",sapaan,"Halo, selamat datang di layanan informasi BPJS Kesehatan. Silakan sampaikan pertanyaan Anda.",sapaan_16
+"Kalau ingin membayar iuran setelah ganti kelas, langkahnya apa saja?",bayar_iuran,Iuran dapat dibayar melalui kanal pembayaran resmi yang bekerja sama dengan BPJS Kesehatan.,bayar_iuran_19
+"Assalamualaikum kak , saya mau konsultasi.",sapaan,"Halo, selamat datang di layanan informasi BPJS Kesehatan. Silakan sampaikan pertanyaan Anda.",sapaan_13
+cara membuat kue bolu?,out_of_scope,"Maaf, pertanyaan tersebut berada di luar cakupan informasi layanan BPJS Kesehatan.",out_of_scope_6
+Bisa dibantu info mengetahui selisih biaya naik kelas?,kelas_rawat,Kelas rawat mengikuti hak kelas peserta dan ketentuan Kelas Rawat Inap Standar yang berlaku.,kelas_rawat_13
+Bisa dibantu info melihat kartu peserta digital di aplikasi?,kartu_digital,Kartu peserta digital dapat diakses melalui aplikasi Mobile JKN.,kartu_digital_0
+"Kalau ingin mengetahui iuran peserta baru bulan pertama, langkahnya apa saja?",iuran,Besaran iuran mengikuti kelas rawat dan segmen kepesertaan sesuai ketentuan yang berlaku.,iuran_22
+Menghapus peserta yang sudah meninggal bisa dilakukan di mana?,ubah_data,"Perubahan data peserta dapat dilakukan melalui Mobile JKN, PANDAWA, atau kantor BPJS Kesehatan dengan dokumen pendukung.",ubah_data_15
+Bisa dibantu info mengecek kelas dan faskes terdaftar?,cek_status,"Status kepesertaan dapat dicek melalui Mobile JKN, PANDAWA, Care Center, atau kantor BPJS Kesehatan.",cek_status_8
+Tolong jelaskan cara berobat darurat saat bepergian.,gawat_darurat,"Dalam kondisi gawat darurat, peserta dapat langsung menuju IGD rumah sakit terdekat.",gawat_darurat_15
+Tolong arahannya untuk mengubah nama ibu kandung peserta.,ubah_data,"Perubahan data peserta dapat dilakukan melalui Mobile JKN, PANDAWA, atau kantor BPJS Kesehatan dengan dokumen pendukung.",ubah_data_20
+"Saya perlu melunasi tunggakan iuran yang menumpuk, harus bagaimana?",tunggakan_denda,Tunggakan iuran perlu dilunasi agar kepesertaan dapat digunakan kembali sesuai ketentuan.,tunggakan_denda_1
+"Mau tanya, cara membuat nasi goreng spesial?",out_of_scope,"Maaf, pertanyaan tersebut berada di luar cakupan informasi layanan BPJS Kesehatan.",out_of_scope_10
+"Mau tanya, mengetahui layanan yang dikecualikan BPJS bisa lewat mana?",layanan_ditanggung,Layanan yang ditanggung mengikuti ketentuan manfaat BPJS Kesehatan dan indikasi medis.,layanan_ditanggung_23
+"Saya ingin membayar iuran lewat ATM, syaratnya apa saja?",bayar_iuran,Iuran dapat dibayar melalui kanal pembayaran resmi yang bekerja sama dengan BPJS Kesehatan.,bayar_iuran_10
+Tolong arahannya untuk memperbaiki tanggal lahir yang keliru.,ubah_data,"Perubahan data peserta dapat dilakukan melalui Mobile JKN, PANDAWA, atau kantor BPJS Kesehatan dengan dokumen pendukung.",ubah_data_16
+Oke terima kasih kak.,penutup,Terima kasih sudah menggunakan layanan informasi BPJS Kesehatan.,penutup_1
+Saya belum paham soal memindahkan faskes setelah menikah.,ganti_faskes,Perubahan faskes tingkat pertama dapat dilakukan melalui Mobile JKN atau kanal resmi BPJS Kesehatan sesuai ketentuan.,ganti_faskes_15
+"Boleh tanya, resep rendang sapi?",out_of_scope,"Maaf, pertanyaan tersebut berada di luar cakupan informasi layanan BPJS Kesehatan.",out_of_scope_18
+"Untuk berobat ketika faskes pertama tutup, saya harus mulai dari mana?",prosedur_berobat,"Berobat dimulai dari faskes tingkat pertama sesuai kepesertaan, kecuali kondisi gawat darurat.",prosedur_berobat_18
+Tolong jelaskan cara mengetahui biaya IGD dengan BPJS.,gawat_darurat,"Dalam kondisi gawat darurat, peserta dapat langsung menuju IGD rumah sakit terdekat.",gawat_darurat_9
+Saya belum paham soal melunasi tunggakan iuran yang menumpuk.,tunggakan_denda,Tunggakan iuran perlu dilunasi agar kepesertaan dapat digunakan kembali sesuai ketentuan.,tunggakan_denda_1
+"Saya perlu mengatasi nama tidak muncul di antrean, harus bagaimana?",antrean_online,Antrean online dapat diambil melalui Mobile JKN atau kanal pendaftaran fasilitas kesehatan sesuai ketersediaan.,antrean_online_23
+Tolong jelaskan cara berobat ke spesialis dengan rujukan.,rujukan,Rujukan diberikan oleh faskes tingkat pertama bila peserta membutuhkan layanan lanjutan di rumah sakit.,rujukan_3
+"Kalau mengetahui persalinan caesar ditanggung, caranya seperti apa?",layanan_ditanggung,Layanan yang ditanggung mengikuti ketentuan manfaat BPJS Kesehatan dan indikasi medis.,layanan_ditanggung_11
+Mengetahui kewajiban peserta mandiri itu bagaimana ya?,peserta_mandiri,Peserta mandiri atau PBPU mendaftarkan diri dan keluarganya serta membayar iuran secara mandiri.,peserta_mandiri_2
+"Saya mau memindahkan faskes setelah menikah, prosedurnya bagaimana?",ganti_faskes,Perubahan faskes tingkat pertama dapat dilakukan melalui Mobile JKN atau kanal resmi BPJS Kesehatan sesuai ketentuan.,ganti_faskes_15
+Berobat ketika faskes tutup itu bagaimana ya?,prosedur_berobat,"Berobat dimulai dari faskes tingkat pertama sesuai kepesertaan, kecuali kondisi gawat darurat.",prosedur_berobat_8
+Saya belum paham soal beralih menjadi peserta mandiri.,peserta_mandiri,Peserta mandiri atau PBPU mendaftarkan diri dan keluarganya serta membayar iuran secara mandiri.,peserta_mandiri_1
+Mengetahui alur berobat peserta baru itu bagaimana ya?,prosedur_berobat,"Berobat dimulai dari faskes tingkat pertama sesuai kepesertaan, kecuali kondisi gawat darurat.",prosedur_berobat_23
+"Untuk mengetahui biaya IGD dengan BPJS, saya harus mulai dari mana?",gawat_darurat,"Dalam kondisi gawat darurat, peserta dapat langsung menuju IGD rumah sakit terdekat.",gawat_darurat_9
+"Saya mau mengaktifkan kembali PBI yang nonaktif, prosedurnya bagaimana?",peserta_pbi,Peserta PBI adalah peserta penerima bantuan iuran dari pemerintah sesuai data dan ketentuan yang berlaku.,peserta_pbi_4
+"Saya perlu mengetahui segmen kepesertaan saya, harus bagaimana?",cek_status,"Status kepesertaan dapat dicek melalui Mobile JKN, PANDAWA, Care Center, atau kantor BPJS Kesehatan.",cek_status_7
+Saya belum paham soal mengajukan cicilan REHAB.,tunggakan_denda,Tunggakan iuran perlu dilunasi agar kepesertaan dapat digunakan kembali sesuai ketentuan.,tunggakan_denda_13
+"Info dong, mengetahui iuran peserta PBI ditanggung siapa gimana?",peserta_pbi,Peserta PBI adalah peserta penerima bantuan iuran dari pemerintah sesuai data dan ketentuan yang berlaku.,peserta_pbi_7
+Melaporkan pungutan biaya tambahan bisa dilakukan di mana?,pengaduan,"Pengaduan layanan dapat disampaikan melalui Care Center 165, PANDAWA, Mobile JKN, atau kantor BPJS Kesehatan.",pengaduan_2
+"Kalau mengetahui selisih biaya naik kelas, caranya seperti apa?",kelas_rawat,Kelas rawat mengikuti hak kelas peserta dan ketentuan Kelas Rawat Inap Standar yang berlaku.,kelas_rawat_13
+"Mau tanya, mengetahui iuran peserta baru bulan pertama bisa lewat mana?",iuran,Besaran iuran mengikuti kelas rawat dan segmen kepesertaan sesuai ketentuan yang berlaku.,iuran_22
+"Saya ingin meminta rujukan ke dokter spesialis, syaratnya apa saja?",rujukan,Rujukan diberikan oleh faskes tingkat pertama bila peserta membutuhkan layanan lanjutan di rumah sakit.,rujukan_10
+"Mau tanya, meminta rujukan ke dokter spesialis bisa lewat mana?",rujukan,Rujukan diberikan oleh faskes tingkat pertama bila peserta membutuhkan layanan lanjutan di rumah sakit.,rujukan_10
+Tolong jelaskan cara mengetahui fasilitas kamar kelas satu.,kelas_rawat,Kelas rawat mengikuti hak kelas peserta dan ketentuan Kelas Rawat Inap Standar yang berlaku.,kelas_rawat_22
+Mengetahui syarat pindah faskes antar kota itu bagaimana ya?,ganti_faskes,Perubahan faskes tingkat pertama dapat dilakukan melalui Mobile JKN atau kanal resmi BPJS Kesehatan sesuai ketentuan.,ganti_faskes_20
+Tolong arahannya untuk mengaktifkan kembali PBPU nonaktif.,peserta_mandiri,Peserta mandiri atau PBPU mendaftarkan diri dan keluarganya serta membayar iuran secara mandiri.,peserta_mandiri_20
+"Kalau membayar iuran di minimarket, caranya seperti apa?",bayar_iuran,Iuran dapat dibayar melalui kanal pembayaran resmi yang bekerja sama dengan BPJS Kesehatan.,bayar_iuran_2
+Mengetahui perubahan nominal iuran terbaru itu bagaimana ya?,iuran,Besaran iuran mengikuti kelas rawat dan segmen kepesertaan sesuai ketentuan yang berlaku.,iuran_15
+"Kalau ingin melunasi tunggakan lewat minimarket, langkahnya apa saja?",tunggakan_denda,Tunggakan iuran perlu dilunasi agar kepesertaan dapat digunakan kembali sesuai ketentuan.,tunggakan_denda_21
+"Kalau ingin pindah faskes ke puskesmas dekat rumah, langkahnya apa saja?",ganti_faskes,Perubahan faskes tingkat pertama dapat dilakukan melalui Mobile JKN atau kanal resmi BPJS Kesehatan sesuai ketentuan.,ganti_faskes_0
+Tolong arahannya untuk mengetahui iuran peserta pekerja.,iuran,Besaran iuran mengikuti kelas rawat dan segmen kepesertaan sesuai ketentuan yang berlaku.,iuran_12
+Tolong jelaskan cara berobat gigi di puskesmas.,prosedur_berobat,"Berobat dimulai dari faskes tingkat pertama sesuai kepesertaan, kecuali kondisi gawat darurat.",prosedur_berobat_15
+"Kalau mengetahui syarat cicilan tunggakan, caranya seperti apa?",tunggakan_denda,Tunggakan iuran perlu dilunasi agar kepesertaan dapat digunakan kembali sesuai ketentuan.,tunggakan_denda_9
+"Saya mau mengakses kartu digital setelah lupa kata sandi, prosedurnya bagaimana?",kartu_digital,Kartu peserta digital dapat diakses melalui aplikasi Mobile JKN.,kartu_digital_19
+"Saya ingin mengetahui layanan yang dikecualikan BPJS, syaratnya apa saja?",layanan_ditanggung,Layanan yang ditanggung mengikuti ketentuan manfaat BPJS Kesehatan dan indikasi medis.,layanan_ditanggung_23
+"Itu saja yang mau saya tanyakan , sampai jumpa.",penutup,Terima kasih sudah menggunakan layanan informasi BPJS Kesehatan.,penutup_8
+"Saya ingin membayar iuran untuk bulan depan, syaratnya apa saja?",bayar_iuran,Iuran dapat dibayar melalui kanal pembayaran resmi yang bekerja sama dengan BPJS Kesehatan.,bayar_iuran_9
+Mengetahui perbedaan pbi apbn dan apbd bisa dilakukan di mana?,peserta_pbi,Peserta PBI adalah peserta penerima bantuan iuran dari pemerintah sesuai data dan ketentuan yang berlaku.,peserta_pbi_21
+Itu saja yang mau saya tanyakan.,penutup,Terima kasih sudah menggunakan layanan informasi BPJS Kesehatan.,penutup_8
+Bagaimana cara membayar iuran di minimarket?,bayar_iuran,Iuran dapat dibayar melalui kanal pembayaran resmi yang bekerja sama dengan BPJS Kesehatan.,bayar_iuran_2
+Tolong jelaskan cara memperbaiki tanggal lahir yang keliru.,ubah_data,"Perubahan data peserta dapat dilakukan melalui Mobile JKN, PANDAWA, atau kantor BPJS Kesehatan dengan dokumen pendukung.",ubah_data_16
+Mengubah data peserta yang salah input itu bagaimana ya?,ubah_data,"Perubahan data peserta dapat dilakukan melalui Mobile JKN, PANDAWA, atau kantor BPJS Kesehatan dengan dokumen pendukung.",ubah_data_24
+"Saya mau mendapatkan kamar sesuai hak kelas, prosedurnya bagaimana?",rawat_inap,Rawat inap dilakukan berdasarkan indikasi medis dan hak kelas peserta di fasilitas kesehatan yang bekerja sama.,rawat_inap_7
+Mengetahui faskes yang masih tersedia itu bagaimana ya?,ganti_faskes,Perubahan faskes tingkat pertama dapat dilakukan melalui Mobile JKN atau kanal resmi BPJS Kesehatan sesuai ketentuan.,ganti_faskes_13
+"Kak, cara membuat nasi goreng spesial?",out_of_scope,"Maaf, pertanyaan tersebut berada di luar cakupan informasi layanan BPJS Kesehatan.",out_of_scope_10
+"Saya ingin naik kelas dari kelas tiga ke kelas dua, syaratnya apa saja?",kelas_rawat,Kelas rawat mengikuti hak kelas peserta dan ketentuan Kelas Rawat Inap Standar yang berlaku.,kelas_rawat_12
+"Mau tanya, mengurus pendaftaran peserta perorangan bisa lewat mana?",daftar_peserta,Pendaftaran peserta dapat dilakukan melalui kanal resmi BPJS Kesehatan dengan menyiapkan identitas dan data keluarga.,daftar_peserta_20
+Assalamualaikum kak kak.,sapaan,"Halo, selamat datang di layanan informasi BPJS Kesehatan. Silakan sampaikan pertanyaan Anda.",sapaan_13
+Mengetahui tindak lanjut laporan pengaduan bisa dilakukan di mana?,pengaduan,"Pengaduan layanan dapat disampaikan melalui Care Center 165, PANDAWA, Mobile JKN, atau kantor BPJS Kesehatan.",pengaduan_24
+"Saya perlu menyampaikan saran untuk BPJS Kesehatan, harus bagaimana?",pengaduan,"Pengaduan layanan dapat disampaikan melalui Care Center 165, PANDAWA, Mobile JKN, atau kantor BPJS Kesehatan.",pengaduan_9
+"Saya ingin membayar iuran dengan transfer bank, syaratnya apa saja?",bayar_iuran,Iuran dapat dibayar melalui kanal pembayaran resmi yang bekerja sama dengan BPJS Kesehatan.,bayar_iuran_15
+"Mau tanya, membayar iuran lewat ATM bisa lewat mana?",bayar_iuran,Iuran dapat dibayar melalui kanal pembayaran resmi yang bekerja sama dengan BPJS Kesehatan.,bayar_iuran_10
+"Saya mau menyampaikan saran untuk BPJS Kesehatan, prosedurnya bagaimana?",pengaduan,"Pengaduan layanan dapat disampaikan melalui Care Center 165, PANDAWA, Mobile JKN, atau kantor BPJS Kesehatan.",pengaduan_9
+"Untuk mengetahui fitur yang ada di Mobile JKN, saya harus mulai dari mana?",mobile_jkn,Mobile JKN adalah aplikasi resmi BPJS Kesehatan untuk mengakses layanan kepesertaan secara digital.,mobile_jkn_3
+Menggunakan mobile jkn di ponsel baru bisa dilakukan di mana?,mobile_jkn,Mobile JKN adalah aplikasi resmi BPJS Kesehatan untuk mengakses layanan kepesertaan secara digital.,mobile_jkn_17
+"Saya mau mengetahui nominal iuran kelas dua, prosedurnya bagaimana?",iuran,Besaran iuran mengikuti kelas rawat dan segmen kepesertaan sesuai ketentuan yang berlaku.,iuran_1
+"Saya perlu mengurus rawat inap karena kecelakaan, harus bagaimana?",rawat_inap,Rawat inap dilakukan berdasarkan indikasi medis dan hak kelas peserta di fasilitas kesehatan yang bekerja sama.,rawat_inap_17
+Saya belum paham soal mendaftarkan orang tua yang belum terdaftar.,daftar_peserta,Pendaftaran peserta dapat dilakukan melalui kanal resmi BPJS Kesehatan dengan menyiapkan identitas dan data keluarga.,daftar_peserta_17
+Bagaimana cara mengatasi akun terdaftar di nomor lama?,mobile_jkn,Mobile JKN adalah aplikasi resmi BPJS Kesehatan untuk mengakses layanan kepesertaan secara digital.,mobile_jkn_22
+Terima kasih sudah membantu ya.,penutup,Terima kasih sudah menggunakan layanan informasi BPJS Kesehatan.,penutup_17
+"Kalau mengubah kelas peserta mandiri, caranya seperti apa?",peserta_mandiri,Peserta mandiri atau PBPU mendaftarkan diri dan keluarganya serta membayar iuran secara mandiri.,peserta_mandiri_11
+Berobat ketika faskes tutup bisa dilakukan di mana?,prosedur_berobat,"Berobat dimulai dari faskes tingkat pertama sesuai kepesertaan, kecuali kondisi gawat darurat.",prosedur_berobat_8
+Bagaimana cara mengubah nomor ponsel di Mobile JKN?,mobile_jkn,Mobile JKN adalah aplikasi resmi BPJS Kesehatan untuk mengakses layanan kepesertaan secara digital.,mobile_jkn_4
+"Saya ingin mengurus pendaftaran peserta perorangan, syaratnya apa saja?",daftar_peserta,Pendaftaran peserta dapat dilakukan melalui kanal resmi BPJS Kesehatan dengan menyiapkan identitas dan data keluarga.,daftar_peserta_20
+Tolong jelaskan cara mengecek kartu saya masih aktif atau tidak.,cek_status,"Status kepesertaan dapat dicek melalui Mobile JKN, PANDAWA, Care Center, atau kantor BPJS Kesehatan.",cek_status_0
+Bisa dibantu info mengetahui iuran peserta PBI dan mandiri?,iuran,Besaran iuran mengikuti kelas rawat dan segmen kepesertaan sesuai ketentuan yang berlaku.,iuran_19
+"Saya mau mengurus rawat inap karena kecelakaan, prosedurnya bagaimana?",rawat_inap,Rawat inap dilakukan berdasarkan indikasi medis dan hak kelas peserta di fasilitas kesehatan yang bekerja sama.,rawat_inap_17
+"Saya ingin mengetahui kamar rawat inap yang tersedia, syaratnya apa saja?",rawat_inap,Rawat inap dilakukan berdasarkan indikasi medis dan hak kelas peserta di fasilitas kesehatan yang bekerja sama.,rawat_inap_2
+"Untuk berobat darurat saat bepergian, saya harus mulai dari mana?",gawat_darurat,"Dalam kondisi gawat darurat, peserta dapat langsung menuju IGD rumah sakit terdekat.",gawat_darurat_15
+Tolong arahannya untuk berobat gigi di puskesmas.,prosedur_berobat,"Berobat dimulai dari faskes tingkat pertama sesuai kepesertaan, kecuali kondisi gawat darurat.",prosedur_berobat_15
+"Saya mau mengatasi nama tidak muncul di antrean, prosedurnya bagaimana?",antrean_online,Antrean online dapat diambil melalui Mobile JKN atau kanal pendaftaran fasilitas kesehatan sesuai ketersediaan.,antrean_online_23
+"Info dong, resep rendang sapi?",out_of_scope,"Maaf, pertanyaan tersebut berada di luar cakupan informasi layanan BPJS Kesehatan.",out_of_scope_18
+"Untuk mengetahui fasilitas kamar kelas satu, saya harus mulai dari mana?",kelas_rawat,Kelas rawat mengikuti hak kelas peserta dan ketentuan Kelas Rawat Inap Standar yang berlaku.,kelas_rawat_22
+"Saya ingin mengubah alamat domisili peserta, syaratnya apa saja?",ubah_data,"Perubahan data peserta dapat dilakukan melalui Mobile JKN, PANDAWA, atau kantor BPJS Kesehatan dengan dokumen pendukung.",ubah_data_11
+Saya belum paham soal mengakses kartu digital setelah ganti ponsel.,kartu_digital,Kartu peserta digital dapat diakses melalui aplikasi Mobile JKN.,kartu_digital_9
+"Info dong, mengatasi Mobile JKN selalu memuat gimana?",mobile_jkn,Mobile JKN adalah aplikasi resmi BPJS Kesehatan untuk mengakses layanan kepesertaan secara digital.,mobile_jkn_19
+"Hai admin bpjs , selamat beraktivitas.",sapaan,"Halo, selamat datang di layanan informasi BPJS Kesehatan. Silakan sampaikan pertanyaan Anda.",sapaan_16
+Melaporkan pungutan biaya tambahan itu bagaimana ya?,pengaduan,"Pengaduan layanan dapat disampaikan melalui Care Center 165, PANDAWA, Mobile JKN, atau kantor BPJS Kesehatan.",pengaduan_2
+"Kalau ingin mengetahui faskes yang tercatat di kepesertaan, langkahnya apa saja?",cek_status,"Status kepesertaan dapat dicek melalui Mobile JKN, PANDAWA, Care Center, atau kantor BPJS Kesehatan.",cek_status_18
+Mengajukan pbi melalui desa itu bagaimana ya?,peserta_pbi,Peserta PBI adalah peserta penerima bantuan iuran dari pemerintah sesuai data dan ketentuan yang berlaku.,peserta_pbi_13
+"Assalamualaikum , mau bertanya.",sapaan,"Halo, selamat datang di layanan informasi BPJS Kesehatan. Silakan sampaikan pertanyaan Anda.",sapaan_5
+Tolong arahannya untuk memastikan iuran sudah membuat kartu aktif.,cek_status,"Status kepesertaan dapat dicek melalui Mobile JKN, PANDAWA, Care Center, atau kantor BPJS Kesehatan.",cek_status_16
+"Makasih banyak kak , sudah paham.",penutup,Terima kasih sudah menggunakan layanan informasi BPJS Kesehatan.,penutup_2
+Bagaimana cara mengetahui persalinan caesar ditanggung?,layanan_ditanggung,Layanan yang ditanggung mengikuti ketentuan manfaat BPJS Kesehatan dan indikasi medis.,layanan_ditanggung_11
+"Kalau mengetahui rujukan untuk fisioterapi, caranya seperti apa?",rujukan,Rujukan diberikan oleh faskes tingkat pertama bila peserta membutuhkan layanan lanjutan di rumah sakit.,rujukan_22
+"Mau tanya, mengetahui operasi usus buntu ditanggung bisa lewat mana?",layanan_ditanggung,Layanan yang ditanggung mengikuti ketentuan manfaat BPJS Kesehatan dan indikasi medis.,layanan_ditanggung_10
+Tolong arahannya untuk mengetahui jumlah tempat tidur KRIS.,kelas_rawat,Kelas rawat mengikuti hak kelas peserta dan ketentuan Kelas Rawat Inap Standar yang berlaku.,kelas_rawat_16
+"Info dong, mengetahui kewajiban peserta mandiri gimana?",peserta_mandiri,Peserta mandiri atau PBPU mendaftarkan diri dan keluarganya serta membayar iuran secara mandiri.,peserta_mandiri_2
