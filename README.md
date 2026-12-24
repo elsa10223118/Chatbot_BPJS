@@ -12,7 +12,7 @@ Proyek ini membangun chatbot informasi layanan BPJS Kesehatan berbasis klasifika
 
 ## Dataset
 
-Dataset akan ditambahkan ke folder `data/` dengan kolom `text` untuk pertanyaan pengguna, `intent` untuk label maksud pertanyaan, dan `answer` untuk jawaban chatbot.
+Dataset ada di folder `data/` dengan kolom `text` untuk pertanyaan pengguna, `intent` untuk label maksud pertanyaan, `answer` untuk jawaban chatbot, dan `group_id` untuk kelompok skenario. Totalnya 1.100 contoh, yaitu 22 intent dengan 50 contoh per intent, dibagi per kelompok skenario menjadi 880 data latih dan 220 data uji beserta hasil preprocessing dua jalurnya. Pemetaan intent ke jawaban ada di `data/intent_to_answer.json`.
 
 ## Menjalankan Aplikasi Streamlit
 
@@ -23,17 +23,14 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Aplikasi awal ini menyediakan antarmuka chat. Dataset dan model prediksi akan dihubungkan sesudah tahap data dan pemodelan selesai.
+Model TF-IDF dengan SVM yang sudah dilatih ada di `models/model_tfidf_svm.pkl` dan pemanggilannya dibungkus `predict_intent` di `src/predict.py`. Rincian serah terima model untuk interface dan deployment ada di `docs/serah-terima-model.md`. Model pembanding IndoBERT diterbitkan di https://huggingface.co/sahruljamil/chatbot-bpjs-indobert.
 
 Panduan menghubungkan repositori ini ke Streamlit Community Cloud ada di `docs/deployment-streamlit.md`.
 
 ## Rencana Berikutnya
 
-- Menyiapkan dataset dan tahap preprocessing.
-- Melatih dan membandingkan TF-IDF dengan SVM dan IndoBERT.
-- Mengevaluasi model dengan accuracy, precision, recall, F1 score, confusion matrix, dan error analysis.
-- Memilih model terbaik dan menghubungkan intent terprediksi ke jawaban chatbot.
-- Menyelesaikan demo deployment dan menyusun laporan akhir.
+- Menghubungkan model ke interface Streamlit dan menyelesaikan demo deployment.
+- Menyusun laporan akhir dan bahan presentasi.
 
 ## Struktur Repositori
 
