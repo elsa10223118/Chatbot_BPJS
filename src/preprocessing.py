@@ -31,6 +31,29 @@ KAMUS_SLANG = {
     "sy": "saya",
     "aku": "saya",
     "tolong": "",
+    # Variasi ejaan sapaan dan penutup yang lazim diketik pengguna,
+    # dinormalisasi ke bentuk yang ada di data latih. Tanpa ini kata
+    # seperti "hallo" tidak dikenal TF-IDF dan terprediksi
+    # out_of_scope padahal maksudnya menyapa.
+    "hallo": "halo",
+    "hello": "halo",
+    "helo": "halo",
+    "halloo": "halo",
+    "haloo": "halo",
+    "haiii": "hai",
+    "hii": "hai",
+    "hei": "hai",
+    "hey": "hai",
+    "assalamualaikum": "halo",
+    "asalamualaikum": "halo",
+    "assalamu": "halo",
+    "alaikum": "",
+    "makasi": "makasih",
+    "terimakasih": "terima kasih",
+    "thanks": "terima kasih",
+    "thank": "terima kasih",
+    "bye": "sampai jumpa",
+    "dadah": "sampai jumpa",
 }
 
 
