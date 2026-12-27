@@ -1,6 +1,5 @@
 import base64
 import logging
-from functools import lru_cache
 from io import BytesIO
 from pathlib import Path
 
@@ -206,7 +205,7 @@ STYLES = """
   --text: #172D4F;
   --input-border: #C6D5E6;
   --placeholder: #7B8FA6;
-  --gutter: 1.25rem;
+  --gutter: clamp(0.85rem, 5vw, 5rem);
 }
 
 html, body, .stApp {
@@ -236,7 +235,7 @@ html, body, .stApp {
 [data-testid="stMainBlockContainer"] {
   position: relative;
   z-index: 1;
-  max-width: 1400px !important;
+  max-width: 1500px !important;
   padding: 0 var(--gutter) 0 !important;
   gap: 0 !important;
 }
@@ -267,16 +266,16 @@ html, body, .stApp {
 }
 
 .decor-plus-left {
-  top: 42%;
-  left: max(10px, 2.4vw);
-  width: clamp(48px, 5.4vw, 86px);
+  top: 43%;
+  left: max(6px, calc(var(--gutter) * 0.14));
+  width: clamp(40px, calc(var(--gutter) * 0.86), 86px);
   aspect-ratio: 1;
 }
 
 .decor-plus-right {
-  top: 60%;
-  right: max(-10px, -0.4vw);
-  width: clamp(40px, 4vw, 62px);
+  top: 61%;
+  right: max(-10px, calc(var(--gutter) * -0.08));
+  width: clamp(34px, calc(var(--gutter) * 0.62), 62px);
   aspect-ratio: 1;
 }
 
@@ -320,7 +319,7 @@ html, body, .stApp {
   display: flex;
   align-items: center;
   gap: 1.1rem;
-  width: min(1360px, calc(100% - 2 * var(--gutter)));
+  width: min(1380px, calc(100% - 2 * var(--gutter) + 2rem));
   margin: 0 auto;
   padding: 0.95rem 0;
   box-sizing: border-box;
@@ -453,7 +452,7 @@ html, body, .stApp {
 [data-testid="stChatMessage"] [data-testid="stChatMessageContent"] {
   min-width: 0;
   max-width: 100%;
-  padding: 0.88rem 1.15rem;
+  padding: 0.95rem 1.25rem;
   border-radius: 18px 18px 18px 8px;
   background: var(--light);
   color: var(--text);
@@ -469,7 +468,7 @@ html, body, .stApp {
 [data-testid="stChatMessageContent"] p {
   margin: 0 0 0.45rem;
   color: inherit;
-  font-size: 0.97rem;
+  font-size: 1.03rem;
   line-height: 1.65;
 }
 
@@ -571,8 +570,8 @@ html, body, .stApp {
 
 /* ---------- Topic buttons ---------- */
 .st-key-topics_section {
-  gap: 0.9rem !important;
-  margin-top: 0.3rem;
+  gap: 1.05rem !important;
+  margin-top: 1.55rem;
 }
 
 .topics-head {
@@ -595,7 +594,7 @@ html, body, .stApp {
   margin: 0 !important;
   padding: 0 !important;
   color: var(--dark-blue) !important;
-  font-size: 1.1rem !important;
+  font-size: 1.24rem !important;
   font-weight: 800 !important;
   line-height: 1.4 !important;
   letter-spacing: 0.005em;
@@ -661,20 +660,22 @@ html, body, .stApp {
 __TOPIC_ICON_CSS__
 
 [class*="st-key-topic_"] button [data-testid="stMarkdownContainer"] {
+  flex: 1 1 auto;
   min-width: 0;
+  width: auto;
   margin: 0 !important;
   padding: 0 !important;
-  text-align: left;
+  text-align: left !important;
 }
 
 [class*="st-key-topic_"] button p {
   margin: 0 !important;
   padding: 0 !important;
   color: var(--navy) !important;
-  font-size: 0.95rem !important;
+  font-size: 1rem !important;
   font-weight: 600 !important;
   line-height: 1.3 !important;
-  text-align: left;
+  text-align: left !important;
   white-space: normal !important;
   overflow-wrap: anywhere;
 }
@@ -961,17 +962,22 @@ __TOPIC_ICON_CSS__
 
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
+  :root {
+    --gutter: clamp(0.85rem, 4vw, 2.5rem);
+  }
+
   .st-key-topics_grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 
   .decor-plus-left {
-    left: 4px;
-    width: 44px;
+    left: 2px;
+    width: 34px;
   }
 
   .decor-plus-right {
-    display: none;
+    right: -6px;
+    width: 28px;
   }
 
   .decor-wave {
@@ -1060,8 +1066,8 @@ __TOPIC_ICON_CSS__
   }
 
   .st-key-topics_section {
-    gap: 0.75rem !important;
-    margin-top: 0.15rem;
+    gap: 0.8rem !important;
+    margin-top: 0.8rem;
   }
 
   .topics-head {
@@ -1069,7 +1075,7 @@ __TOPIC_ICON_CSS__
   }
 
   .topics-head h2.topics-title {
-    font-size: 0.94rem !important;
+    font-size: 1.02rem !important;
   }
 
   .st-key-topics_grid {
@@ -1090,7 +1096,7 @@ __TOPIC_ICON_CSS__
   }
 
   [class*="st-key-topic_"] button p {
-    font-size: 0.84rem !important;
+    font-size: 0.86rem !important;
     line-height: 1.25 !important;
   }
 
